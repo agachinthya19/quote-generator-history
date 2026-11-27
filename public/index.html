@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Generator with History</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="small-heading">A LITTLE INSPIRATION</p>
+      <h1>Quote Generator</h1>
+      <p class="subtitle">Discover a thought. Save the ones you love.</p>
+    </header>
+
+    <section class="quote-card">
+      <div class="quote-mark">“</div>
+      <p id="quoteText" class="quote-text">Click the button to get your first quote.</p>
+      <p id="quoteAuthor" class="quote-author">— Unknown</p>
+      <p id="quoteSource" class="source-label"></p>
+      <div class="actions">
+        <button id="newQuoteBtn" class="primary-btn">New Quote</button>
+        <button id="favoriteBtn" class="secondary-btn">♡ Save Favourite</button>
+        <button id="copyBtn" class="light-btn">Copy</button>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="history-section">
+      <div class="section-title">
+        <div>
+          <p class="small-heading">YOUR COLLECTION</p>
+          <h2>Favourite History</h2>
+        </div>
+        <span id="favoriteCount" class="count">0 saved</span>
+      </div>
+      <div id="favoritesList" class="favorites-list">
+        <p class="empty-state">Your saved quotes will appear here.</p>
+      </div>
+    </section>
+    <footer>Quotes for a brighter day ✨</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

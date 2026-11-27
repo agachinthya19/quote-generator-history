@@ -1,0 +1,15 @@
+[
+  { "id": 30, "text": "Sample quotation 30 for API fallback testing.", "author": "Sample Author 7", "topic": "Creativity" },
+  { "id": 31, "text": "Sample quotation 31 for API fallback testing.", "author": "Sample Author 5", "topic": "Creativity" },
+  { "id": 32, "text": "Sample quotation 32 for API fallback testing.", "author": "Sample Author 6", "topic": "Creativity" },
+  { "id": 33, "text": "Sample quotation 33 for API fallback testing.", "author": "Sample Author 1", "topic": "Work" },
+  { "id": 34, "text": "Sample quotation 34 for API fallback testing.", "author": "Sample Author 1", "topic": "Creativity" },
+  { "id": 35, "text": "Sample quotation 35 for API fallback testing.", "author": "Sample Author 17", "topic": "Work" },
+  { "id": 36, "text": "Sample quotation 36 for API fallback testing.", "author": "Sample Author 14", "topic": "Creativity" },
+  { "id": 37, "text": "Sample quotation 37 for API fallback testing.", "author": "Sample Author 4", "topic": "Learning" },
+  { "id": 38, "text": "Sample quotation 38 for API fallback testing.", "author": "Sample Author 17", "topic": "Learning" },
+  { "id": 39, "text": "Sample quotation 39 for API fallback testing.", "author": "Sample Author 13", "topic": "Learning" },
+  { "id": 40, "text": "Sample quotation 40 for API fallback testing.", "author": "Sample Author 10", "topic": "Work" },
+  { "id": 41, "text": "Sample quotation 41 for API fallback testing.", "author": "Sample Author 3", "topic": "Learning" },
+  { "id": 42, "text": "Sample quotation 42 for API fallback testing.", "author": "Sample Author 3", "topic": "Creativity" }
+]
